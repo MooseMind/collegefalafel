@@ -9,127 +9,127 @@ this.getMenu = function() {
     "SANDWICH_EAST_COAST_DONAIR": {
       "name": "East Coast Donair",
       "desc": "White or whole wheat pita - filled with donair meat & toppings of your choice with sweet donair sauce.",
-      "price": "$14.11"
+      "price": "$14.99"
     },
 
     "SANDWICH_CHICKEN_SHAWARMA": {
       "name": "Chicken Shawarma",
       "desc": "White or whole wheat pita - filled with marinated chicken & toppings of your choice.",
-      "price": "$14.11"
+      "price": "$13.99"
     },
 
     "SANDWICH_BEEF_SHAWARMA": {
       "name": "Beef Shawarma",
       "desc": "White or whole wheat pita - filled with marinated beef & toppings of your choice with sweet donair sauce.",
-      "price": "$15.29"
+      "price": "$14.99"
     },
 
     "SANDWICH_LAMB_SHAWARMA": {
       "name": "Lamb Shawarma",
       "desc": "White or whole wheat pita - filled with marinated lamb & toppings of your choice.",
-      "price": "$15.29"
+      "price": "$16.99"
     },
 
     "SANDWICH_FALAFEL": {
       "name": "Falafel",
       "desc": "White or whole wheat pita - filled with 3 vegan falafel balls & toppings of your choice.",
-      "price": "$12.94"
+      "price": "$12.99"
     },
 
     "SANDWICH_CHICKEN_BREAST_KEBAB": {
       "name": "Chicken Breast Kebab",
       "desc": "White or whole wheat pita - filled with marinated chicken breast & toppings of your choice.",
-      "price": "$14.11"
+      "price": "$14.99"
     },
 
     "SANDWICH_VEAL_LIVER": {
       "name": "Veal Liver",
       "desc": "White or whole wheat pita - filled with marinated veal liver & toppings of your choice.",
-      "price": "$14.11"
+      "price": "$14.99"
     },
 
     "SANDWICH_KEFTA_BURGER": {
       "name": "Kefta Burger",
       "desc": "White or whole wheat pita - filled with lean ground beef & toppings of your choice",
-      "price": "$14.11"
+      "price": "$13.99"
     },
 
     "SANDWICH_VEGETARIAN": {
       "name": "Vegetarian",
       "desc": "White or whole wheat pita - filled with stuffed eggplant & toppings of your choice.",
-      "price": "$13.47"
+      "price": "$12.99"
     },
 
     "SANDWICH_FISH_FILLET": {
       "name": "Fish Fillet",
       "desc": "White or whole wheat pita - filled with marinated fish fillet & toppings of your choice.",
-      "price": "$15.29"
+      "price": "$14.99"
     },
 
     "SANDWICH_BREAKFAST_SANDWICH": {
       "name": "Breakfast Sandwich",
       "desc": "White or whole wheat pita - filled with scrambled eggs & toppings of your choice.",
-      "price": "$12.93"
+      "price": "$13.29"
     },
 
     "PLATE_EAST_COAST_DONAIR": {
       "name": "East Coast Donair",
       "desc": "Rice with mixed vegetables and curried potatoes - with donair meat & sides and toppings of your choice with sweet donair sauce.",
-      "price": "$21.17"
+      "price": "$19.99"
     },
 
     "PLATE_CHICKEN_SHAWARMA": {
       "name": "Chicken Shawarma",
       "desc": "Rice with mixed vegetables and curried potatoes - with marinated chicken & sides, toppings and sauces of your choice",
-      "price": "$21.17"
+      "price": "$19.99"
     },
 
     "PLATE_BEEF_SHAWARMA": {
       "name": "Beef Shawarma",
       "desc": "Rice with mixed vegetables and curried potatoes - with marinated beef & sides, toppings and sauces of your choice",
-      "price": "$22.37"
+      "price": "$20.99"
     },
 
     "PLATE_LAMB_SHAWARMA": {
       "name": "Lamb Shawarma",
       "desc": "Rice with mixed vegetables and curried potatoes - with marinated lamb & sides, toppings and sauces of your choice",
-      "price": "$22.37"
+      "price": "$21.99"
     },
 
     "PLATE_FALAFEL": {
       "name": "Falafel",
       "desc": "Rice with mixed vegetables and curried potatoes - with 3 falafel balls & sides, toppings and sauces of your choice",
-      "price": "$18.82"
+      "price": "$18.99"
     },
 
     "PLATE_CHICKEN_BREAST_KEBAB": {
       "name": "Chicken Breast Kebab",
       "desc": "Rice with mixed vegetables and curried potatoes - with marinated chicken breast & sides, toppings and sauces of your choice",
-      "price": "$21.17"
+      "price": "$19.99"
     },
 
     "PLATE_VEAL_LIVER": {
       "name": "Veal Liver",
       "desc": "Rice with mixed vegetables and curried potatoes - with marinated veal liver & sides, toppings and sauces of your choice",
-      "price": "$21.17"
+      "price": "$19.99"
     },
 
     "PLATE_KEFTA_BURGER": {
       "name": "Kefta Burger",
       "desc": "Rice with mixed vegetables and curried potatoes - with lean ground beef & sides, toppings and sauces of your choice",
-      "price": "$21.17"
+      "price": "$19.99"
     },
 
     "PLATE_VEGETARIAN": {
       "name": "Vegetarian",
       "desc": "Rice with mixed vegetables and curried potatoes - with stuffed eggplant & sides, toppings and sauces of your choice",
-      "price": "$19.24"
+      "price": "$18.99"
     },
 
     "PLATE_FISH_FILLET": {
       "name": "Fish Fillet",
       "desc": "Rice with mixed vegetables and curried potatoes - with marinated fish fillet & sides, toppings and sauces of your choice",
-      "price": "$22.35"
+      "price": "$20.99"
     },
 
     "SIDE_SPINACH_PIE": {
