@@ -9,19 +9,19 @@ this.getMenu = function() {
     "SANDWICH_EAST_COAST_DONAIR": {
       "name": "East Coast Donair",
       "desc": "White or whole wheat pita - filled with donair meat & toppings of your choice with sweet donair sauce.",
-      "price": "$14.99"
+      "price": "$15.99"
     },
 
     "SANDWICH_CHICKEN_SHAWARMA": {
       "name": "Chicken Shawarma",
       "desc": "White or whole wheat pita - filled with marinated chicken & toppings of your choice.",
-      "price": "$13.99"
+      "price": "$14.99"
     },
 
     "SANDWICH_BEEF_SHAWARMA": {
       "name": "Beef Shawarma",
       "desc": "White or whole wheat pita - filled with marinated beef & toppings of your choice with sweet donair sauce.",
-      "price": "$14.99"
+      "price": "$15.99"
     },
 
     "SANDWICH_LAMB_SHAWARMA": {
@@ -51,7 +51,7 @@ this.getMenu = function() {
     "SANDWICH_KEFTA_BURGER": {
       "name": "Kefta Burger",
       "desc": "White or whole wheat pita - filled with lean ground beef & toppings of your choice",
-      "price": "$13.99"
+      "price": "$14.99"
     },
 
     "SANDWICH_VEGETARIAN": {
@@ -87,7 +87,7 @@ this.getMenu = function() {
     "PLATE_BEEF_SHAWARMA": {
       "name": "Beef Shawarma",
       "desc": "Rice with mixed vegetables and curried potatoes - with marinated beef & sides, toppings and sauces of your choice",
-      "price": "$20.99"
+      "price": "$19.99"
     },
 
     "PLATE_LAMB_SHAWARMA": {
@@ -153,19 +153,19 @@ this.getMenu = function() {
     "SIDE_CHICKEN_SAMOUSA": {
       "name": "Chicken Samousa",
       "desc": "Chicken - Potato, corn, green peas, carrots.",
-      "price": "$4.39"
+      "price": "$2.99"
     },
 
     "SIDE_BEEF_SAMOUSA": {
       "name": "Beef Samousa",
       "desc": "Beef - Potato, corn, green peas, carrots.",
-      "price": "$4.39"
+      "price": "$2.99"
     },
 
     "SIDE_VEGETABLE_SAMOUSA": {
       "name": "Vegetable Samousa",
       "desc": "Veggie - Potato, corn, green peas, carrots.",
-      "price": "$4.39"
+      "price": "$2.99"
     },
 
     "SIDE_GRAPE_VINE_ROLL_GF": {
@@ -183,7 +183,7 @@ this.getMenu = function() {
     "SIDE_LENTIL_SOUP_GF": {
       "name": "Lentil Soup (GF)",
       "desc": "Soup with green lentils, herbs, onions, tomato, carrots, and garlic.",
-      "price": "$8.79"
+      "price": "$7.99"
     },
 
     "SIDE_STUFFED_EGGPLANT_GF": {
@@ -195,7 +195,7 @@ this.getMenu = function() {
     "SIDE_HUMMUS_GF": {
       "name": "Hummus (GF)",
       "desc": "Made from boiled chickpeas, Tahina (sesame sauce), garlic, lemon and, black pepper",
-      "price": "$7.69"
+      "price": "$6.99"
     },
 
     "SIDE_CURRIED_POTATOES_GF": {
@@ -207,13 +207,13 @@ this.getMenu = function() {
     "SIDE_RICE_WITH_MIXED_VEGETABLES_GF": {
       "name": "Rice With Mixed Vegetables (GF)",
       "desc": "Curried, parboiled rice mixed with corn, peas, and carrots",
-      "price": "$8.79"
+      "price": "$7.99"
     },
 
     "SIDE_FRESH_CUT_FRIES_GF": {
       "name": "Fresh Cut Fries (GF)",
       "desc": "Freshly cut potatoes deep-fried",
-      "price": "$8.79"
+      "price": "$6.99"
     },
 
     "SALAD_CHICKPEA_SALAD_GF": {
@@ -339,25 +339,25 @@ this.getMenu = function() {
     "VEGAN_FALAFEL_SANDWICH": {
       "name": "Falafel Sandwich",
       "desc": "White or whole wheat pita - filled with 3 vegan falafel balls & toppings of your choice.",
-      "price": "$12.93"
+      "price": "$12.99"
     },
 
     "VEGAN_VEGETARIAN_SANDWICH": {
       "name": "Vegetarian Sandwich",
       "desc": "White or whole wheat pita - filled with stuffed eggplant & toppings of your choice.",
-      "price": "$13.47"
+      "price": "$12.99"
     },
 
     "VEGAN_FALAFEL_PLATE": {
       "name": "Falafel Plate",
       "desc": "Rice and potatoes - with 3 falafel balls & sides, toppings and sauces of your choice",
-      "price": "$18.82"
+      "price": "$18.99"
     },
 
     "VEGAN_VEGETARIAN_PLATE": {
       "name": "Vegetarian Plate",
       "desc": "Rice and potatoes - with stuffed eggplant & sides, toppings and sauces of your choice",
-      "price": "$19.24"
+      "price": "$18.99"
     },
 
     "VEGAN_FALAFEL_COMBO": {
@@ -375,7 +375,7 @@ this.getMenu = function() {
     "VEGAN_VEGETARIAN_SAMOUSA": {
       "name": "Vegetarian Samousa",
       "desc": "Veggie - Potato, corn, green peas, carrots.",
-      "price": "$4.39"
+      "price": "$2.99"
     },
 
     "VEGAN_GRAPE_VINE_ROLL": {
@@ -405,19 +405,19 @@ this.getMenu = function() {
     "VEGAN_CURRIED_RICE_WITH_MIXED_VEGETABLES": {
       "name": "Rice With Mixed Vegetables",
       "desc": "Curried, parboiled rice mixed with corn, peas, and carrots",
-      "price": "$8.79"
+      "price": "$7.99"
     },
 
     "VEGAN_FRESH_CUT_FRIES": {
       "name": "Fresh Cut Fries",
       "desc": "Freshly cut potatoes deep-fried",
-      "price": "$8.79"
+      "price": "$6.99"
     },
 
     "VEGAN_LENTIL_SOUP": {
       "name": "Lentil Soup",
       "desc": "Soup with green lentils, herbs, onions, tomato, carrots, and garlic.",
-      "price": "$8.79"
+      "price": "$7.99"
     },
 
     "VEGAN_CHICKPEA_SALAD": {
@@ -550,5 +550,4 @@ this.getMenu = function() {
 
 }
 
-});
-
+}); 
