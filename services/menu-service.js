@@ -153,19 +153,19 @@ this.getMenu = function() {
     "SIDE_CHICKEN_SAMOUSA": {
       "name": "Chicken Samousa",
       "desc": "Chicken - Potato, corn, green peas, carrots.",
-      "price": "$2.99"
+      "price": "$4.39"
     },
 
     "SIDE_BEEF_SAMOUSA": {
       "name": "Beef Samousa",
       "desc": "Beef - Potato, corn, green peas, carrots.",
-      "price": "$2.99"
+      "price": "$4.39"
     },
 
     "SIDE_VEGETABLE_SAMOUSA": {
       "name": "Vegetable Samousa",
       "desc": "Veggie - Potato, corn, green peas, carrots.",
-      "price": "$2.99"
+      "price": "$4.39"
     },
 
     "SIDE_GRAPE_VINE_ROLL_GF": {
@@ -183,7 +183,7 @@ this.getMenu = function() {
     "SIDE_LENTIL_SOUP_GF": {
       "name": "Lentil Soup (GF)",
       "desc": "Soup with green lentils, herbs, onions, tomato, carrots, and garlic.",
-      "price": "$7.99"
+      "price": "$8.79"
     },
 
     "SIDE_STUFFED_EGGPLANT_GF": {
@@ -195,7 +195,7 @@ this.getMenu = function() {
     "SIDE_HUMMUS_GF": {
       "name": "Hummus (GF)",
       "desc": "Made from boiled chickpeas, Tahina (sesame sauce), garlic, lemon and, black pepper",
-      "price": "$6.99"
+      "price": "$7.69"
     },
 
     "SIDE_CURRIED_POTATOES_GF": {
@@ -207,13 +207,13 @@ this.getMenu = function() {
     "SIDE_RICE_WITH_MIXED_VEGETABLES_GF": {
       "name": "Rice With Mixed Vegetables (GF)",
       "desc": "Curried, parboiled rice mixed with corn, peas, and carrots",
-      "price": "$7.99"
+      "price": "$8.79"
     },
 
     "SIDE_FRESH_CUT_FRIES_GF": {
       "name": "Fresh Cut Fries (GF)",
       "desc": "Freshly cut potatoes deep-fried",
-      "price": "$6.99"
+      "price": "$8.79"
     },
 
     "SALAD_CHICKPEA_SALAD_GF": {
@@ -375,7 +375,7 @@ this.getMenu = function() {
     "VEGAN_VEGETARIAN_SAMOUSA": {
       "name": "Vegetarian Samousa",
       "desc": "Veggie - Potato, corn, green peas, carrots.",
-      "price": "$2.99"
+      "price": "$4.39"
     },
 
     "VEGAN_GRAPE_VINE_ROLL": {
@@ -405,19 +405,19 @@ this.getMenu = function() {
     "VEGAN_CURRIED_RICE_WITH_MIXED_VEGETABLES": {
       "name": "Rice With Mixed Vegetables",
       "desc": "Curried, parboiled rice mixed with corn, peas, and carrots",
-      "price": "$7.99"
+      "price": "$8.79"
     },
 
     "VEGAN_FRESH_CUT_FRIES": {
       "name": "Fresh Cut Fries",
       "desc": "Freshly cut potatoes deep-fried",
-      "price": "$6.99"
+      "price": "$8.79"
     },
 
     "VEGAN_LENTIL_SOUP": {
       "name": "Lentil Soup",
       "desc": "Soup with green lentils, herbs, onions, tomato, carrots, and garlic.",
-      "price": "$7.99"
+      "price": "$8.79"
     },
 
     "VEGAN_CHICKPEA_SALAD": {
